@@ -9,4 +9,7 @@ function multiply(c,b) {
     return c*b
 }
 
+function div(d,v) {
+    return d/v;
+}
 
